@@ -1,0 +1,12 @@
+{
+  "final_val_accuracy": 0.8790513873100281,
+  "final_val_loss": 0.33641737699508667,
+  "classes": [
+    "F0",
+    "F1",
+    "F2",
+    "F3",
+    "F4"
+  ],
+  "model": "VGG16 fine-tuned"
+}

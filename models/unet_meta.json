@@ -1,0 +1,9 @@
+{
+  "img_size": 128,
+  "threshold": 0.5,
+  "trained_classes": [
+    "Benign",
+    "Malignant",
+    "Normal"
+  ]
+}

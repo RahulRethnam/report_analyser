@@ -1,0 +1,31 @@
+# BioInsight - Requirements
+# ============================================================
+# Phase 1: Foundation
+streamlit>=1.30.0
+sqlalchemy>=2.0.0
+plotly>=5.18.0
+pillow>=10.0.0
+
+# Phase 2: ML Engine (XGBoost risk scoring + SHAP)
+scikit-learn>=1.3.0
+xgboost>=2.0.0
+shap>=0.43.0
+pandas>=2.1.0
+numpy>=1.25.0
+joblib>=1.3.0
+
+# Phase 3: AI Engines (MedGemma OCR, TxGemma, MedSigLIP, Whisper)
+huggingface-hub>=0.20.0
+requests>=2.31.0
+
+# Phase 4: Visualization
+altair>=5.2.0
+
+# Phase 5: Scan CNN (MobileNetV2 liver ultrasound classifier)
+tensorflow>=2.15.0
+
+# Phase 6: Report Export
+weasyprint>=62.0
+
+# Utilities
+python-dotenv>=1.0.0

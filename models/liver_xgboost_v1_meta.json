@@ -1,0 +1,17 @@
+{
+  "features": [
+    "Total Bilirubin",
+    "Direct Bilirubin",
+    "Total Protein",
+    "Albumin",
+    "A:G Ratio",
+    "SGPT (ALT)",
+    "SGOT (AST)",
+    "Alkaline Phosphatase"
+  ],
+  "classes": [
+    "Low Risk",
+    "Moderate Risk",
+    "High Risk"
+  ]
+}

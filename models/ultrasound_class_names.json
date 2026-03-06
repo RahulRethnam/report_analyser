@@ -1,0 +1,23 @@
+{
+  "class_names": [
+    "Benign",
+    "Malignant",
+    "Normal"
+  ],
+  "class_to_idx": {
+    "Benign": 0,
+    "Malignant": 1,
+    "Normal": 2
+  },
+  "model_type": "ultrasound",
+  "descriptions": {
+    "Benign": "Benign liver growth \u2014 non-cancerous lesion",
+    "Malignant": "Malignant tumour \u2014 possible liver cancer",
+    "Normal": "No significant lesion detected"
+  },
+  "risk_level": {
+    "Benign": "LOW RISK",
+    "Malignant": "SIGNIFICANT RISK",
+    "Normal": "NO LESION DETECTED"
+  }
+}

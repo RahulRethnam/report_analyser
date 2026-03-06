@@ -1,0 +1,3 @@
+"""
+BioInsight — core package
+"""

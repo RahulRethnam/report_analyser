@@ -1,0 +1,24 @@
+{
+  "class_names": [
+    "F0",
+    "F1",
+    "F2",
+    "F3",
+    "F4"
+  ],
+  "class_to_idx": {
+    "F0": 0,
+    "F1": 1,
+    "F2": 2,
+    "F3": 3,
+    "F4": 4
+  },
+  "model_type": "fibrosis",
+  "descriptions": {
+    "F0": "No fibrosis (Normal liver)",
+    "F1": "Portal fibrosis without septa",
+    "F2": "Periportal fibrosis / few septa",
+    "F3": "Bridging fibrosis (many septa)",
+    "F4": "Cirrhosis"
+  }
+}

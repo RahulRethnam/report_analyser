@@ -1,0 +1,23 @@
+# Environment
+.env
+venv/
+__pycache__/
+*.pyc
+
+# Database
+db/bioinsight.db
+
+# Uploaded scans (user data)
+db/scans/*
+!db/scans/.gitkeep
+
+# ML models (too large for git)
+ml/*.pkl
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+Thumbs.db
+.DS_Store

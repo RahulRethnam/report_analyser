@@ -1,0 +1,14 @@
+{
+  "features": [
+    "Creatinine",
+    "Blood Urea",
+    "Uric Acid",
+    "Sodium",
+    "Potassium"
+  ],
+  "classes": [
+    "Low Risk",
+    "Moderate Risk",
+    "High Risk"
+  ]
+}
